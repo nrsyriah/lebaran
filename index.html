@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lebaran Saya</title>
+
+<!-- FONT PREMIUM -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    background:#faf7f9;
+    color:#2c2c2c;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:white;
+    border-bottom:1px solid #eee;
+}
+
+.logo{
+    font-family:'Playfair Display', serif;
+    font-size:20px;
+    color:#b03060;
+}
+
+.nav-links a{
+    margin-left:25px;
+    text-decoration:none;
+    color:#555;
+    font-size:14px;
+}
+
+.nav-links a:hover{
+    color:#b03060;
+}
+
+/* HERO */
+.hero{
+    height:85vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),
+               url('assets/pantai.jpg');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h1{
+    font-family:'Playfair Display', serif;
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:16px;
+    opacity:0.9;
+}
+
+/* SECTION */
+.section{
+    max-width:1000px;
+    margin:70px auto;
+    padding:0 20px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+.card{
+    background:rgb(109, 139, 145);
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    font-family:'Playfair Display', serif;
+    margin-bottom:10px;
+    color:#b03060;
+}
+
+.card p{
+    font-size:14px;
+    color:#555;
+    line-height:1.7;
+    text-align: justify;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    background:#b03060;
+    color:white;
+    margin-top:50px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Lebaran Story</div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="kegiatan.html">Kegiatan</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>Moment Lebaran yang Berkesan</h1>
+        <p>Sebuah cerita sederhana tentang kebersamaan dan kenangan</p>
+    </div>
+</div>
+
+<!-- CONTENT -->
+<div class="section">
+
+<div class="grid">
+
+<div class="card">
+    <h3>Pantai</h3>
+    <p>
+    Pada hari Lebaran, saya menghabiskan waktu bersama adik dan sepupu
+    dengan pergi ke pantai. Suasana yang tenang dan kebersamaan yang tercipta
+    membuat momen ini terasa sangat berharga.
+    </p>
+</div>
+
+<div class="card">
+    <h3>Kebersamaan</h3>
+    <p>
+    Lebaran menjadi waktu yang tepat untuk berkumpul dengan keluarga.
+    Momen sederhana seperti berbincang dan tertawa bersama menjadi hal
+    yang paling berarti.
+    </p>
+</div>
+
+<div class="card">
+    <h3>Pasar Malam</h3>
+    <p>
+    Pada malam hari, kami pergi ke pasar malam. Suasana yang ramai dan
+    penuh cahaya memberikan pengalaman yang menyenangkan dan melengkapi
+    hari yang penuh kebahagiaan.
+    </p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+Nur syariah Manalu | 085364321077
+</footer>
+
+</body>
+</html>
